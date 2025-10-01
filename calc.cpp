@@ -1,4 +1,5 @@
 #include <iostream>
+#include <cmath> // <-- ДОДАЄМО БІБЛІОТЕКУ
 using namespace std;
 
 int main() {
@@ -36,6 +37,10 @@ int main() {
     }
     result = (double) a / b; // <-- ЛОГІКА ДІЛЕННЯ
             break;
+	case 5:
+        result = pow(a, b); // <-- ЛОГІКА СТЕПЕНЯ
+        break;
+           
         default:
             cout << "Помилка: Неправильний оператор!" << endl;
             return 1;
