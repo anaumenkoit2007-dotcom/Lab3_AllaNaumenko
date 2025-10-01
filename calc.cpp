@@ -20,10 +20,10 @@ int main() {
             result = a + b; // <-- ЛОГІКА ДОДАВАННЯ
             break;
         case 2:
-            // TODO: code for subtraction
+            result = a - b; // <-- ЛОГІКА ВІДНІМАННЯ
             break;
         case 3: 
-            // TODO: code for multiplication
+            result = a * b; // <-- ЛОГІКА МНОЖЕННЯ
             break;
         case 4: 
             // TODO: code for division
