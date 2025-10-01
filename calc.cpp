@@ -21,12 +21,20 @@ int main() {
             break;
         case 2:
             result = a - b; // <-- ЛОГІКА ВІДНІМАННЯ
+<<<<<<< HEAD
 	    break;
+=======
+            break;
+>>>>>>> multiplication
         case 3: 
-            // TODO: code for multiplication
+            result = a * b; // <-- ЛОГІКА МНОЖЕННЯ
             break;
         case 4: 
-            // TODO: code for division
+            if (b == 0) {
+        cout << "Помилка: Ділення на нуль неможливе!" << endl;
+        // У цьому випадку 'result' залишиться 0, або можна вийти
+    }
+    result = (double) a / b; // <-- ЛОГІКА ДІЛЕННЯ
             break;
         default:
             cout << "Помилка: Неправильний оператор!" << endl;
